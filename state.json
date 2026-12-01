@@ -2715,10 +2715,17 @@
     "19511604",
     "19512306",
     "19512332",
-    "19512344"
+    "19512344",
+    "19512365",
+    "19512408",
+    "19512879",
+    "19514565",
+    "19514936",
+    "19515621",
+    "19515872"
   ],
-  "last_post_id": 19512344,
-  "last_publication_at": "2026-11-30T22:31:20.847182+00:00",
+  "last_post_id": 19515872,
+  "last_publication_at": "2026-12-01T11:13:12.793846+00:00",
   "last_notified_error": "ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)",
   "auto_paused": false,
   "bot_enabled": true,
@@ -30021,9 +30028,79 @@
       "agents": [
         "hush"
       ]
+    },
+    {
+      "id": "19512365",
+      "at": "2026-12-01T11:12:51.814165+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "hush"
+      ]
+    },
+    {
+      "id": "19512408",
+      "at": "2026-12-01T11:12:56.893827+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "skye"
+      ]
+    },
+    {
+      "id": "19512879",
+      "at": "2026-12-01T11:12:58.862367+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "skye"
+      ]
+    },
+    {
+      "id": "19514565",
+      "at": "2026-12-01T11:13:03.780369+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19514936",
+      "at": "2026-12-01T11:13:05.759584+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19515621",
+      "at": "2026-12-01T11:13:10.858411+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "skye"
+      ]
+    },
+    {
+      "id": "19515872",
+      "at": "2026-12-01T11:13:12.793846+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "skye"
+      ]
     }
   ],
-  "last_published_id": "19512344",
+  "last_published_id": "19515872",
   "last_update_id": 506713682,
   "post_delay": 1,
   "publication_errors": [
