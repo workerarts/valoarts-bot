@@ -2743,10 +2743,21 @@
     "19523139",
     "19524064",
     "19524456",
-    "19524917"
+    "19524917",
+    "19526427",
+    "19526803",
+    "19527288",
+    "19529456",
+    "19529866",
+    "19530100",
+    "19530115",
+    "19530436",
+    "19532875",
+    "19533235",
+    "19534312"
   ],
-  "last_post_id": 19524917,
-  "last_publication_at": "2026-12-02T09:04:06.698848+00:00",
+  "last_post_id": 19534312,
+  "last_publication_at": "2026-12-03T11:34:56.908597+00:00",
   "last_notified_error": "ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)",
   "auto_paused": false,
   "bot_enabled": true,
@@ -30329,9 +30340,119 @@
       "agents": [
         "skye"
       ]
+    },
+    {
+      "id": "19526427",
+      "at": "2026-12-03T11:33:57.112401+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19526803",
+      "at": "2026-12-03T11:34:09.246790+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19527288",
+      "at": "2026-12-03T11:34:21.019755+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "skye"
+      ]
+    },
+    {
+      "id": "19529456",
+      "at": "2026-12-03T11:34:31.819072+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19529866",
+      "at": "2026-12-03T11:34:36.761409+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19530100",
+      "at": "2026-12-03T11:34:38.701958+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19530115",
+      "at": "2026-12-03T11:34:43.752216+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19530436",
+      "at": "2026-12-03T11:34:45.628388+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "skye"
+      ]
+    },
+    {
+      "id": "19532875",
+      "at": "2026-12-03T11:34:50.658282+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19533235",
+      "at": "2026-12-03T11:34:52.384571+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19534312",
+      "at": "2026-12-03T11:34:56.908597+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "hush"
+      ]
     }
   ],
-  "last_published_id": "19524917",
+  "last_published_id": "19534312",
   "last_update_id": 506713682,
   "post_delay": 1,
   "publication_errors": [
