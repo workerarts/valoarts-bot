@@ -2771,10 +2771,17 @@
     "19544713",
     "19545074",
     "19545308",
-    "19545717"
+    "19545717",
+    "19546970",
+    "19547469",
+    "19547842",
+    "19548112",
+    "19548399",
+    "19548479",
+    "19548844"
   ],
-  "last_post_id": 19545717,
-  "last_publication_at": "2026-12-04T07:25:20.105414+00:00",
+  "last_post_id": 19548844,
+  "last_publication_at": "2026-12-04T16:15:25.211209+00:00",
   "last_notified_error": "ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)",
   "auto_paused": false,
   "bot_enabled": true,
@@ -30637,9 +30644,79 @@
       "agents": [
         "neon"
       ]
+    },
+    {
+      "id": "19546970",
+      "at": "2026-12-04T16:15:00.200792+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "killjoy"
+      ]
+    },
+    {
+      "id": "19547469",
+      "at": "2026-12-04T16:15:05.067502+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "sage"
+      ]
+    },
+    {
+      "id": "19547842",
+      "at": "2026-12-04T16:15:07.064856+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "viper"
+      ]
+    },
+    {
+      "id": "19548112",
+      "at": "2026-12-04T16:15:12.237326+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19548399",
+      "at": "2026-12-04T16:15:14.271416+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19548479",
+      "at": "2026-12-04T16:15:19.126075+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19548844",
+      "at": "2026-12-04T16:15:25.211209+00:00",
+      "source": "auto",
+      "type": "video",
+      "art": "original",
+      "agents": [
+        "viper"
+      ]
     }
   ],
-  "last_published_id": "19545717",
+  "last_published_id": "19548844",
   "last_update_id": 506713682,
   "post_delay": 1,
   "publication_errors": [
