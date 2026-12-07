@@ -2818,10 +2818,19 @@
     "19573411",
     "19574373",
     "19574689",
-    "19575206"
+    "19575206",
+    "19575861",
+    "19575935",
+    "19576245",
+    "19577257",
+    "19577723",
+    "19578437",
+    "19578456",
+    "19580016",
+    "19580179"
   ],
-  "last_post_id": 19575206,
-  "last_publication_at": "2026-12-07T10:13:43.610665+00:00",
+  "last_post_id": 19580179,
+  "last_publication_at": "2026-12-07T23:51:41.699165+00:00",
   "last_notified_error": "ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)",
   "auto_paused": false,
   "bot_enabled": true,
@@ -31155,9 +31164,97 @@
       "agents": [
         "killjoy"
       ]
+    },
+    {
+      "id": "19575861",
+      "at": "2026-12-07T23:51:14.453204+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "original",
+      "agents": []
+    },
+    {
+      "id": "19575935",
+      "at": "2026-12-07T23:51:19.388802+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "sage"
+      ]
+    },
+    {
+      "id": "19576245",
+      "at": "2026-12-07T23:51:21.235066+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "viper"
+      ]
+    },
+    {
+      "id": "19577257",
+      "at": "2026-12-07T23:51:25.987819+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "killjoy"
+      ]
+    },
+    {
+      "id": "19577723",
+      "at": "2026-12-07T23:51:27.873737+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "clove"
+      ]
+    },
+    {
+      "id": "19578437",
+      "at": "2026-12-07T23:51:32.784862+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "killjoy"
+      ]
+    },
+    {
+      "id": "19578456",
+      "at": "2026-12-07T23:51:34.538732+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19580016",
+      "at": "2026-12-07T23:51:39.643278+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "killjoy"
+      ]
+    },
+    {
+      "id": "19580179",
+      "at": "2026-12-07T23:51:41.699165+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "viper"
+      ]
     }
   ],
-  "last_published_id": "19575206",
+  "last_published_id": "19580179",
   "last_update_id": 506713682,
   "post_delay": 1,
   "publication_errors": [
