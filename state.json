@@ -2878,10 +2878,14 @@
     "19624437",
     "19624443",
     "19624448",
-    "19628356"
+    "19628356",
+    "19637890",
+    "19640355",
+    "19640525",
+    "19641182"
   ],
-  "last_post_id": 19628356,
-  "last_publication_at": "2026-12-13T01:49:59.717509+00:00",
+  "last_post_id": 19641182,
+  "last_publication_at": "2026-12-14T05:51:13.763539+00:00",
   "last_notified_error": "ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)",
   "auto_paused": false,
   "bot_enabled": true,
@@ -31815,9 +31819,49 @@
       "agents": [
         "jett"
       ]
+    },
+    {
+      "id": "19637890",
+      "at": "2026-12-14T05:51:02.730592+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "hush"
+      ]
+    },
+    {
+      "id": "19640355",
+      "at": "2026-12-14T05:51:07.484768+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "hush"
+      ]
+    },
+    {
+      "id": "19640525",
+      "at": "2026-12-14T05:51:09.185082+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19641182",
+      "at": "2026-12-14T05:51:13.763539+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "original",
+      "agents": [
+        "viper"
+      ]
     }
   ],
-  "last_published_id": "19628356",
+  "last_published_id": "19641182",
   "last_update_id": 506713682,
   "post_delay": 1,
   "publication_errors": [
