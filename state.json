@@ -3025,10 +3025,32 @@
     "19727308",
     "19727574",
     "19727818",
-    "19728414"
+    "19728414",
+    "19729324",
+    "19730383",
+    "19730386",
+    "19730393",
+    "19730394",
+    "19730398",
+    "19730399",
+    "19730401",
+    "19730402",
+    "19730405",
+    "19730408",
+    "19730413",
+    "19730417",
+    "19730421",
+    "19730425",
+    "19730426",
+    "19730429",
+    "19730434",
+    "19730438",
+    "19730441",
+    "19730447",
+    "19732198"
   ],
-  "last_post_id": 19728414,
-  "last_publication_at": "2026-12-23T10:55:54.361122+00:00",
+  "last_post_id": 19732198,
+  "last_publication_at": "2026-12-23T17:45:17.440871+00:00",
   "last_notified_error": "ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)",
   "auto_paused": false,
   "bot_enabled": true,
@@ -33439,9 +33461,229 @@
       "agents": [
         "hush"
       ]
+    },
+    {
+      "id": "19729324",
+      "at": "2026-12-23T17:44:00.401509+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "clove"
+      ]
+    },
+    {
+      "id": "19730383",
+      "at": "2026-12-23T17:44:05.564200+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730386",
+      "at": "2026-12-23T17:44:07.741333+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730393",
+      "at": "2026-12-23T17:44:13.005376+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730394",
+      "at": "2026-12-23T17:44:14.823792+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730398",
+      "at": "2026-12-23T17:44:19.829870+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730399",
+      "at": "2026-12-23T17:44:21.862158+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730401",
+      "at": "2026-12-23T17:44:26.930428+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730402",
+      "at": "2026-12-23T17:44:29.273661+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730405",
+      "at": "2026-12-23T17:44:34.428977+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730408",
+      "at": "2026-12-23T17:44:36.265064+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730413",
+      "at": "2026-12-23T17:44:41.241164+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730417",
+      "at": "2026-12-23T17:44:43.501355+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730421",
+      "at": "2026-12-23T17:44:48.784682+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730425",
+      "at": "2026-12-23T17:44:50.721252+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730426",
+      "at": "2026-12-23T17:44:55.710784+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730429",
+      "at": "2026-12-23T17:44:57.681291+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730434",
+      "at": "2026-12-23T17:45:02.515086+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730438",
+      "at": "2026-12-23T17:45:04.750618+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730441",
+      "at": "2026-12-23T17:45:09.719082+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19730447",
+      "at": "2026-12-23T17:45:11.587208+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19732198",
+      "at": "2026-12-23T17:45:17.440871+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
     }
   ],
-  "last_published_id": "19728414",
+  "last_published_id": "19732198",
   "last_update_id": 506713682,
   "post_delay": 1,
   "publication_errors": [
