@@ -3093,10 +3093,18 @@
     "19738492",
     "19738499",
     "19738500",
-    "19738512"
+    "19738512",
+    "19739097",
+    "19739446",
+    "19739448",
+    "19739455",
+    "19739462",
+    "19739465",
+    "19739470",
+    "19740941"
   ],
-  "last_post_id": 19738512,
-  "last_publication_at": "2026-12-24T09:28:27.810006+00:00",
+  "last_post_id": 19740941,
+  "last_publication_at": "2026-12-24T16:43:45.392886+00:00",
   "last_notified_error": "ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)",
   "auto_paused": false,
   "bot_enabled": true,
@@ -34187,9 +34195,90 @@
       "agents": [
         "neon"
       ]
+    },
+    {
+      "id": "19739097",
+      "at": "2026-12-24T16:43:18.549484+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "harbor",
+        "neon"
+      ]
+    },
+    {
+      "id": "19739446",
+      "at": "2026-12-24T16:43:23.894152+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "deadlock"
+      ]
+    },
+    {
+      "id": "19739448",
+      "at": "2026-12-24T16:43:26.146432+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "deadlock"
+      ]
+    },
+    {
+      "id": "19739455",
+      "at": "2026-12-24T16:43:30.929325+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "deadlock"
+      ]
+    },
+    {
+      "id": "19739462",
+      "at": "2026-12-24T16:43:32.702870+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "deadlock"
+      ]
+    },
+    {
+      "id": "19739465",
+      "at": "2026-12-24T16:43:38.169046+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "deadlock"
+      ]
+    },
+    {
+      "id": "19739470",
+      "at": "2026-12-24T16:43:40.575423+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "deadlock"
+      ]
+    },
+    {
+      "id": "19740941",
+      "at": "2026-12-24T16:43:45.392886+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "original",
+      "agents": [
+        "reyna"
+      ]
     }
   ],
-  "last_published_id": "19738512",
+  "last_published_id": "19740941",
   "last_update_id": 506713682,
   "post_delay": 1,
   "publication_errors": [
