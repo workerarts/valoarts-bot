@@ -3167,10 +3167,12 @@
     "19769654",
     "19770864",
     "19772007",
-    "19772048"
+    "19772048",
+    "19773883",
+    "19775035"
   ],
-  "last_post_id": 19772048,
-  "last_publication_at": "2026-12-27T23:30:21.107961+00:00",
+  "last_post_id": 19775035,
+  "last_publication_at": "2026-12-28T03:11:23.040070+00:00",
   "last_notified_error": "ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)",
   "auto_paused": false,
   "bot_enabled": true,
@@ -35013,9 +35015,29 @@
       "agents": [
         "reyna"
       ]
+    },
+    {
+      "id": "19773883",
+      "at": "2026-12-28T03:11:18.249635+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
+    },
+    {
+      "id": "19775035",
+      "at": "2026-12-28T03:11:23.040070+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "sage"
+      ]
     }
   ],
-  "last_published_id": "19772048",
+  "last_published_id": "19775035",
   "last_update_id": 506713682,
   "post_delay": 1,
   "publication_errors": [
