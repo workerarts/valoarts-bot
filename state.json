@@ -3177,10 +3177,11 @@
     "19777468",
     "19779211",
     "19780473",
-    "19780988"
+    "19780988",
+    "19783047"
   ],
-  "last_post_id": 19780988,
-  "last_publication_at": "2026-12-28T21:39:37.971469+00:00",
+  "last_post_id": 19783047,
+  "last_publication_at": "2026-12-29T04:00:56.708595+00:00",
   "last_notified_error": "ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)",
   "auto_paused": false,
   "bot_enabled": true,
@@ -35123,9 +35124,19 @@
       "agents": [
         "neon"
       ]
+    },
+    {
+      "id": "19783047",
+      "at": "2026-12-29T04:00:56.708595+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "original",
+      "agents": [
+        "brimstone"
+      ]
     }
   ],
-  "last_published_id": "19780988",
+  "last_published_id": "19783047",
   "last_update_id": 506713682,
   "post_delay": 1,
   "publication_errors": [
