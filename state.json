@@ -3229,10 +3229,11 @@
     "19821725",
     "19822142",
     "19825073",
-    "19825293"
+    "19825293",
+    "19826936"
   ],
-  "last_post_id": 19825293,
-  "last_publication_at": "2027-01-02T14:51:05.965965+00:00",
+  "last_post_id": 19826936,
+  "last_publication_at": "2027-01-02T19:50:49.494241+00:00",
   "last_notified_error": "ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)",
   "auto_paused": false,
   "bot_enabled": true,
@@ -35697,9 +35698,19 @@
       "agents": [
         "killjoy"
       ]
+    },
+    {
+      "id": "19826936",
+      "at": "2027-01-02T19:50:49.494241+00:00",
+      "source": "auto",
+      "type": "image",
+      "art": "ai_generated",
+      "agents": [
+        "neon"
+      ]
     }
   ],
-  "last_published_id": "19825293",
+  "last_published_id": "19826936",
   "last_update_id": 506713682,
   "post_delay": 1,
   "publication_errors": [
